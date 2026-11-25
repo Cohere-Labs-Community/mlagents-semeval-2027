@@ -1,0 +1,3 @@
+# Only baselines.py tfidf needs these. All other scripts use the standard library.
+scikit-learn>=1.4
+numpy>=1.26
