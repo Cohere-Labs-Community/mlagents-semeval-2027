@@ -1,0 +1,60 @@
+{
+  "forms": [
+    {
+      "key": "signup",
+      "title": "Cohere Labs SemEval-2027 (Tasks 10 & 11): Sign-up",
+      "description": "Sign up for the Cohere Labs community effort on SemEval-2027 Task 10 (AgentRisk) and Task 11 (VAKRA-Advanced). After you sign up, do the warm-up for your task by 1 Dec 2026, 23:59 AoE.\n\nTask intros and warm-ups: [repo link]\nGround rules: [ground rules doc link]\n\nOnly the project leads can see your answers.",
+      "items": [
+        {"type": "text", "title": "About you"},
+        {"type": "short", "title": "Full name", "required": true},
+        {"type": "short", "title": "Discord username", "required": true},
+        {"type": "short", "title": "GitHub username", "help": "Needed for access to the private research repo.", "required": true},
+        {"type": "short", "title": "Hugging Face username"},
+        {"type": "short", "title": "Time zone", "help": "For example UTC+5:30 or US Eastern.", "required": true},
+        {"type": "short", "title": "Affiliation or role", "help": "For example: PhD student at X, ML engineer, independent."},
+
+        {"type": "page", "title": "Your task", "help": "You join one main task. You can help on the second task in a support role once you pass the warm-up for your main task."},
+        {"type": "radio", "title": "Main task", "required": true, "options": ["Task 10: AgentRisk", "Task 11: VAKRA-Advanced"]},
+        {"type": "radio", "title": "Interested in a support role on the other task later?", "required": true, "options": ["Yes", "No", "Maybe"]},
+        {"type": "checkbox", "title": "AgentRisk: which parts interest you? (skip if VAKRA)", "options": ["Subtask 1: risk level", "Subtask 2a: harm domains", "Subtask 2b: risk drivers", "Subtask 3: policy-guided intervention", "Fine-tuning an open model", "Prompting / LLM-as-judge", "Uncertainty and calibration"]},
+        {"type": "checkbox", "title": "VAKRA: which parts interest you? (skip if AgentRisk)", "options": ["Capability 1: API chaining", "Capability 2: tool selection", "Capability 3: multi-hop", "Capability 4: multi-source + policies", "Agent design / prompting", "Training an open tool-calling model (SFT / RL)", "Environment, Docker and evaluation infra"]},
+
+        {"type": "page", "title": "Time and skills"},
+        {"type": "radio", "title": "Hours per week you can give, Dec to Jan", "required": true, "options": ["Under 3", "3 to 5", "5 to 10", "More than 10"]},
+        {"type": "radio", "title": "Are you available during the evaluation period (January 2027)?", "required": true, "options": ["Yes", "Partly", "No", "Not sure yet"]},
+        {"type": "checkbox", "title": "Skills you bring", "required": true, "options": ["LLM prompting and agents", "Fine-tuning / RL", "Classical ML", "Data analysis and annotation", "Infra: Docker, GPUs, pipelines", "Evaluation and statistics", "Paper writing"]},
+        {"type": "checkbox", "title": "Compute you can use", "required": true, "options": ["Own GPU", "Cloud or university GPUs", "Paid LLM API keys", "Only a laptop"]},
+
+        {"type": "page", "title": "Other teams", "help": "This is about fair credit, not a test. If you have made progress with another team, you are welcome to keep working there."},
+        {"type": "radio", "title": "Are you on another team or group for Task 10 or Task 11?", "required": true, "options": ["No", "Yes, for Task 10", "Yes, for Task 11", "Yes, for both"]},
+        {"type": "paragraph", "title": "If yes: which team, and do you plan to stay there or move here?"},
+
+        {"type": "page", "title": "Agreements", "help": "Tick each box to continue."},
+        {"type": "checkbox", "title": "Ground rules", "required": true, "options": ["I have read the ground rules."]},
+        {"type": "checkbox", "title": "Confidentiality", "required": true, "options": ["I will keep unpublished code and results inside Cohere Labs spaces until the task results are public."]},
+        {"type": "checkbox", "title": "One group", "required": true, "options": ["I will not start separate groups, servers or repos for this project."]},
+        {"type": "checkbox", "title": "Credit", "required": true, "options": ["I understand credit follows recorded contributions (experiment logs, PRs)."]},
+        {"type": "checkbox", "title": "Warm-up", "required": true, "options": ["I will do the warm-up to join a squad."]},
+        {"type": "paragraph", "title": "Anything else we should know?"}
+      ]
+    },
+    {
+      "key": "warmup",
+      "title": "Cohere Labs SemEval-2027 (Tasks 10 & 11): Warm-up submission",
+      "description": "Submit your warm-up by 1 Dec 2026, 23:59 AoE. Use the one-page report template in the repo: [repo link]\n\nShare files as private links (Google Doc, Drive zip or secret gist). Don't post results publicly.",
+      "items": [
+        {"type": "short", "title": "Discord username", "required": true},
+        {"type": "radio", "title": "Task", "required": true, "options": ["Task 10: AgentRisk", "Task 11: VAKRA-Advanced"]},
+        {"type": "radio", "title": "Experiment option you chose", "required": true, "options": ["A", "B", "C", "D (AgentRisk only)"]},
+        {"type": "short", "title": "Link to your one-page report", "help": "Make sure the leads can view it.", "required": true},
+        {"type": "short", "title": "Link to your code (private)", "required": true},
+        {"type": "radio", "title": "Did the baseline reproduce?", "help": "AgentRisk: majority MAE 1.294. VAKRA: rule gate refusal F1 0.653.", "required": true, "options": ["Yes", "No (explained in report)"]},
+        {"type": "radio", "title": "VAKRA only: did you get the Docker environment running?", "required": true, "options": ["Yes", "Tried, it failed", "Did not try", "Not on VAKRA"]},
+        {"type": "paragraph", "title": "Your headline result in 1-3 lines", "help": "Baseline vs yours, with the split (grouped CV, dev or proxy).", "required": true},
+        {"type": "short", "title": "Hours spent", "required": true},
+        {"type": "paragraph", "title": "AI tools used, and for what", "required": true},
+        {"type": "checkbox", "title": "Confirmation", "required": true, "options": ["This is my own work, and I have not shared it publicly."]}
+      ]
+    }
+  ]
+}
