@@ -73,7 +73,7 @@ admin/             Google Form questions for leads
 
 - Keep unpublished results and code inside Cohere Labs spaces until the task results are public.
 - Credit follows what you did, recorded in the experiment log (CRediT roles). See [CONTRIBUTING.md](CONTRIBUTING.md).
-- If you are on another team for the same task, say so in the sign-up form and message a lead.
+- If you are on another team for the same task, message a lead privately on Discord.
 
 ## Licences
 

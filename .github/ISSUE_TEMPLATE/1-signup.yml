@@ -6,8 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Takes one minute. **This issue is public**, so don't add anything private.
-        Next step after this: the warm-up for your task, due **1 Dec 2026, 23:59 AoE**.
+        Takes one minute. **This issue is public**, so it only asks what you would share on Discord anyway.
+        Leads will ask for anything else (time, other teams, compute) in private.
+        Next step: the warm-up for your task, due **1 Dec 2026, 23:59 AoE**.
   - type: input
     id: discord
     attributes:
@@ -21,21 +22,6 @@ body:
       options:
         - "Task 10: AgentRisk"
         - "Task 11: VAKRA-Advanced"
-    validations:
-      required: true
-  - type: dropdown
-    id: hours
-    attributes:
-      label: Hours per week, Dec to Jan
-      options: ["Under 3", "3 to 5", "5 to 10", "More than 10"]
-    validations:
-      required: true
-  - type: dropdown
-    id: otherteam
-    attributes:
-      label: Are you on another team for Task 10 or 11?
-      description: If yes, message a lead on Discord with details.
-      options: ["No", "Yes"]
     validations:
       required: true
   - type: checkboxes
