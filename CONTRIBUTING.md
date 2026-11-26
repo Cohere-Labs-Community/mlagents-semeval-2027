@@ -2,7 +2,7 @@
 
 ## During the warm-up
 
-Work alone and submit through the [warm-up form](https://github.com/dpaul0501/cohere-labs-semeval-2027/issues/new?template=2-warmup.yml). Don't open pull requests here with warm-up solutions.
+Work alone and submit through the warm-up Google Form posted in the channel. Don't open pull requests here with warm-up solutions.
 
 Fixes to the starter code are welcome: a bug in a script, a wrong number in a README, a broken link. Open an issue or a small PR and say how you checked it.
 

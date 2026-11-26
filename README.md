@@ -19,9 +19,9 @@ You join **one main task**. See [Rules in short](#rules-in-short) and [CONTRIBUT
 
 ## How to join
 
-1. **Sign up:** [open the sign-up form](https://github.com/dpaul0501/cohere-labs-semeval-2027/issues/new?template=1-signup.yml) (one minute; needs a GitHub account).
+1. **Sign up** with the Google Form posted in the Cohere Labs ML Agents channel. Only the leads see your answers.
 2. **Do the warm-up** for your task by **1 Dec 2026, 23:59 AoE**: [AgentRisk](tasks/agentrisk/WARMUP.md) · [VAKRA](tasks/vakra/WARMUP.md).
-3. **Submit** your one-page report ([template](templates/warmup_report.md)) and tell us with the [warm-up form](https://github.com/dpaul0501/cohere-labs-semeval-2027/issues/new?template=2-warmup.yml). Keep the report behind a leads-only link.
+3. **Submit** your one-page report ([template](templates/warmup_report.md)) with the warm-up Google Form posted in the channel. Share it as a leads-only link.
 4. **Early December:** leads form squads, share the private research repo and start the research.
 
 ## Timeline
@@ -66,7 +66,6 @@ Data downloads to `data/` and outputs go to `outputs/`. Both are git-ignored. Ne
 tasks/agentrisk/   README (task intro), WARMUP, scripts/
 tasks/vakra/       README (task intro), WARMUP, scripts/
 templates/         warm-up report, experiment log
-admin/             Google Form questions for leads
 ```
 
 ## Rules in short
@@ -77,4 +76,4 @@ admin/             Google Form questions for leads
 
 ## Licences
 
-The code in this repo is ours. The data is not. VAKRA is CC BY-NC-SA 4.0 (non-commercial, share-alike). The AgentRisk data card states no licence; ask the organizers before redistributing.
+The code in this repo is MIT-licensed (see [LICENSE](LICENSE)). The data is not ours and is not included. VAKRA is CC BY-NC-SA 4.0 (non-commercial, share-alike). The AgentRisk data card states no licence; ask the organizers before redistributing.

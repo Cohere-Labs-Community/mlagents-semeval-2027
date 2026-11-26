@@ -34,7 +34,7 @@ Use `evaluate.py` for A–C so your file format is checked.
 
 ## Part 4: Report (required)
 
-Fill in [`templates/warmup_report.md`](../../templates/warmup_report.md). One page. Then open the [warm-up form](https://github.com/dpaul0501/cohere-labs-semeval-2027/issues/new?template=2-warmup.yml) with private links to your report and code.
+Fill in [`templates/warmup_report.md`](../../templates/warmup_report.md). One page. Then submit private links to your report and code with the warm-up Google Form posted in the channel.
 
 ## Rules
 
