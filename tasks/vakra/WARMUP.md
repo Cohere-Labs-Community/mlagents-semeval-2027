@@ -30,12 +30,12 @@ For A, write predictions as `{"uuid": "...", "refuse": true}` per line and run `
 
 ## Part 4: Report (required)
 
-Fill in [`templates/warmup_report.md`](../../templates/warmup_report.md). One page. Submit it with the warm-up submission form shared in the channel.
+Fill in [`templates/warmup_report.md`](../../templates/warmup_report.md). One page. Then open the [warm-up form](https://github.com/dpaul0501/cohere-labs-semeval-2027/issues/new?template=2-warmup.yml) with private links to your report and code.
 
 ## Rules
 
 - Work on your own. You can ask setup questions in the channel. Don't share solutions.
-- Don't post results or code publicly before the task's results are out. Share code as a private link (secret gist or Drive zip) in the form.
+- Don't post results or code publicly before the task's results are out. Share code as a private link (secret gist or Drive zip) in the warm-up form.
 - Don't open public issues or leaderboard submissions on IBM's repo for this project without a lead's OK. Setup bug reports are fine.
 - Say which AI tools you used and for what.
 

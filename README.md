@@ -15,13 +15,13 @@ A Cohere Labs community project for two SemEval-2027 shared tasks on AI agents. 
 | Agents, tool use, retrieval, systems work, Docker | VAKRA |
 | Light compute (a laptop) | Either. VAKRA's full environment needs ~35 GB disk and Docker. |
 
-You join **one main task**. See the ground rules doc shared with the sign-up form.
+You join **one main task**. See [Rules in short](#rules-in-short) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How to join
 
-1. **Sign up** with the form posted in the Cohere Labs ML Agents channel (from 24 Nov 2026).
+1. **Sign up:** [open the sign-up form](https://github.com/dpaul0501/cohere-labs-semeval-2027/issues/new?template=1-signup.yml) (one minute; needs a GitHub account).
 2. **Do the warm-up** for your task by **1 Dec 2026, 23:59 AoE**: [AgentRisk](tasks/agentrisk/WARMUP.md) · [VAKRA](tasks/vakra/WARMUP.md).
-3. **Submit** your one-page report ([template](templates/warmup_report.md)) with the warm-up submission form.
+3. **Submit** your one-page report ([template](templates/warmup_report.md)) and tell us with the [warm-up form](https://github.com/dpaul0501/cohere-labs-semeval-2027/issues/new?template=2-warmup.yml). Keep the report behind a leads-only link.
 4. **Early December:** leads form squads, share the private research repo and start the research.
 
 ## Timeline
@@ -53,7 +53,7 @@ SemEval 2027: https://semeval.github.io/SemEval2027/
 ## Setup
 
 ```bash
-git clone <this repo> && cd <this repo>
+git clone https://github.com/dpaul0501/cohere-labs-semeval-2027.git && cd cohere-labs-semeval-2027
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
@@ -73,7 +73,7 @@ admin/             Google Form questions for leads
 
 - Keep unpublished results and code inside Cohere Labs spaces until the task results are public.
 - Credit follows what you did, recorded in the experiment log (CRediT roles). See [CONTRIBUTING.md](CONTRIBUTING.md).
-- If you are on another team for the same task, say so in the sign-up form.
+- If you are on another team for the same task, say so in the sign-up form and message a lead.
 
 ## Licences
 

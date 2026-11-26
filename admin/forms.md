@@ -12,7 +12,7 @@ Two forms. In Settings for each: collect email addresses on, allow response edit
 
 **Description:**
 > Sign up for the Cohere Labs community effort on SemEval-2027 Task 10 (AgentRisk) and Task 11 (VAKRA-Advanced). After you sign up, do the warm-up for your task by 1 Dec 2026, 23:59 AoE.
-> Task intros and warm-ups: [repo link]
+> Task intros and warm-ups: https://github.com/dpaul0501/cohere-labs-semeval-2027
 > Ground rules: [ground rules doc link]
 > Only the project leads can see your answers.
 
@@ -54,7 +54,7 @@ Help text: "This is about fair credit, not a test. If you have made progress wit
 18. Anything else we should know? (Para)
 
 **Confirmation message:**
-> Thanks for signing up! Next: do the warm-up for your task by 1 Dec 2026, 23:59 AoE. Start here: [repo link]
+> Thanks for signing up! Next: do the warm-up for your task by 1 Dec 2026, 23:59 AoE. Start here: https://github.com/dpaul0501/cohere-labs-semeval-2027
 
 ---
 
@@ -63,7 +63,7 @@ Help text: "This is about fair credit, not a test. If you have made progress wit
 **Title:** Cohere Labs SemEval-2027 (Tasks 10 & 11): Warm-up submission
 
 **Description:**
-> Submit your warm-up by 1 Dec 2026, 23:59 AoE. Use the one-page report template in the repo: [repo link]
+> Submit your warm-up by 1 Dec 2026, 23:59 AoE. Use the one-page report template in the repo: https://github.com/dpaul0501/cohere-labs-semeval-2027
 > Share files as private links (Google Doc, Drive zip or secret gist). Don't post results publicly.
 
 1. Discord username (Short, req)

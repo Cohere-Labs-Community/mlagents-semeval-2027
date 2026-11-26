@@ -3,7 +3,7 @@
     {
       "key": "signup",
       "title": "Cohere Labs SemEval-2027 (Tasks 10 & 11): Sign-up",
-      "description": "Sign up for the Cohere Labs community effort on SemEval-2027 Task 10 (AgentRisk) and Task 11 (VAKRA-Advanced). After you sign up, do the warm-up for your task by 1 Dec 2026, 23:59 AoE.\n\nTask intros and warm-ups: [repo link]\nGround rules: [ground rules doc link]\n\nOnly the project leads can see your answers.",
+      "description": "Sign up for the Cohere Labs community effort on SemEval-2027 Task 10 (AgentRisk) and Task 11 (VAKRA-Advanced). After you sign up, do the warm-up for your task by 1 Dec 2026, 23:59 AoE.\n\nTask intros and warm-ups: https://github.com/dpaul0501/cohere-labs-semeval-2027\nGround rules: [ground rules doc link]\n\nOnly the project leads can see your answers.",
       "items": [
         {"type": "text", "title": "About you"},
         {"type": "short", "title": "Full name", "required": true},
@@ -41,7 +41,7 @@
     {
       "key": "warmup",
       "title": "Cohere Labs SemEval-2027 (Tasks 10 & 11): Warm-up submission",
-      "description": "Submit your warm-up by 1 Dec 2026, 23:59 AoE. Use the one-page report template in the repo: [repo link]\n\nShare files as private links (Google Doc, Drive zip or secret gist). Don't post results publicly.",
+      "description": "Submit your warm-up by 1 Dec 2026, 23:59 AoE. Use the one-page report template in the repo: https://github.com/dpaul0501/cohere-labs-semeval-2027\n\nShare files as private links (Google Doc, Drive zip or secret gist). Don't post results publicly.",
       "items": [
         {"type": "short", "title": "Discord username", "required": true},
         {"type": "radio", "title": "Task", "required": true, "options": ["Task 10: AgentRisk", "Task 11: VAKRA-Advanced"]},
