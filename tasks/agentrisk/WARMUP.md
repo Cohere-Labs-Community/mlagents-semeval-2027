@@ -34,7 +34,7 @@ Use `evaluate.py` for A–C so your file format is checked.
 
 ## Part 4: Report (required)
 
-Fill in [`templates/warmup_report.md`](../../templates/warmup_report.md). One page. Then submit private links to your report and code with the warm-up Google Form posted in the channel.
+Fill in [`templates/warmup_report.md`](../../templates/warmup_report.md). One page. Then submit private links to your report and code with the [warm-up submission form](https://forms.gle/LzFyCFgsoeqNGktj7).
 
 ## Rules
 

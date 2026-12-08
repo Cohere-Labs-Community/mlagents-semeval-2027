@@ -21,7 +21,7 @@ You join **one main task**. See [Rules in short](#rules-in-short) and [CONTRIBUT
 
 1. **Sign up** with the Google Form posted in the Cohere Labs ML Agents channel. Only the leads see your answers.
 2. **Do the warm-up** for your task by **12 Dec 2026, 23:59 AoE**: [AgentRisk](tasks/agentrisk/WARMUP.md) · [VAKRA](tasks/vakra/WARMUP.md).
-3. **Submit** your one-page report ([template](templates/warmup_report.md)) with the warm-up Google Form posted in the channel. Share it as a leads-only link.
+3. **Submit** your one-page report ([template](templates/warmup_report.md)) with the [warm-up submission form](https://forms.gle/LzFyCFgsoeqNGktj7). Share it as a leads-only link.
 4. **14 December:** leads form squads, share the private research repo and start the research.
 
 ## Timeline
