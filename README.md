@@ -20,17 +20,17 @@ You join **one main task**. See [Rules in short](#rules-in-short) and [CONTRIBUT
 ## How to join
 
 1. **Sign up** with the Google Form posted in the Cohere Labs ML Agents channel. Only the leads see your answers.
-2. **Do the warm-up** for your task by **1 Dec 2026, 23:59 AoE**: [AgentRisk](tasks/agentrisk/WARMUP.md) · [VAKRA](tasks/vakra/WARMUP.md).
+2. **Do the warm-up** for your task by **12 Dec 2026, 23:59 AoE**: [AgentRisk](tasks/agentrisk/WARMUP.md) · [VAKRA](tasks/vakra/WARMUP.md).
 3. **Submit** your one-page report ([template](templates/warmup_report.md)) with the warm-up Google Form posted in the channel. Share it as a leads-only link.
-4. **Early December:** leads form squads, share the private research repo and start the research.
+4. **14 December:** leads form squads, share the private research repo and start the research.
 
 ## Timeline
 
 | When | What |
 |---|---|
 | 24 Nov 2026 | Sign-up form and warm-ups out |
-| 1 Dec 2026 | Warm-up due |
-| Early Dec 2026 | Squads formed; research starts in the private repo |
+| 12 Dec 2026 | Warm-up due (extended from 1 Dec) |
+| 14 Dec 2026 | Squads formed; research starts in the private repo |
 | Dec 2026 | Explore: each squad builds one complete approach |
 | Early Jan 2027 | Exploit: combine the best parts; freeze the system |
 | 10–31 Jan 2027 | AgentRisk evaluation (VAKRA: January, dates to be announced) |
@@ -53,7 +53,7 @@ SemEval 2027: https://semeval.github.io/SemEval2027/
 ## Setup
 
 ```bash
-git clone https://github.com/dpaul0501/cohere-labs-semeval-2027.git && cd cohere-labs-semeval-2027
+git clone https://github.com/Cohere-Labs-Community/mlagents-semeval-2027.git && cd mlagents-semeval-2027
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```

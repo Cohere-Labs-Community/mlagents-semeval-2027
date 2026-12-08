@@ -1,6 +1,6 @@
 # AgentRisk warm-up
 
-**Time:** about 4–6 hours. **Due:** 1 Dec 2026, 23:59 AoE. **Cost:** free. You don't need a paid API or a GPU.
+**Time:** about 4–6 hours. **Due:** 12 Dec 2026, 23:59 AoE. **Cost:** free. You don't need a paid API or a GPU.
 
 The warm-up shows that you can run the code, read the data closely and report honestly. It is not a contest. A clean negative result with a clear reason beats a high number we can't trust.
 

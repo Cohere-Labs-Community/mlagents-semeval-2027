@@ -1,6 +1,6 @@
 # VAKRA warm-up
 
-**Time:** about 4–6 hours on the light path, more if you set up Docker. **Due:** 1 Dec 2026, 23:59 AoE. **Cost:** free. You don't need a paid API.
+**Time:** about 4–6 hours on the light path, more if you set up Docker. **Due:** 12 Dec 2026, 23:59 AoE. **Cost:** free. You don't need a paid API.
 
 The warm-up shows that you can run the code, read the data closely and report honestly. It is not a contest.
 
