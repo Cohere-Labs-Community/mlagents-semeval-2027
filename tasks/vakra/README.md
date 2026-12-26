@@ -26,7 +26,7 @@ The IBM repo is the source of truth for setup and scoring. Everything in this fo
 |---|---|---|---|---|---|
 | 1 | API chaining | Chain generic data tools (`initialize_active_data` → `filter_data` → `aggregate_data` ...) | 1,324 | 2,077 | mean 4.05, max 12 |
 | 2 | Tool selection | Pick the one right endpoint out of many near-duplicates | 1,860 | 1,597 | exactly 1 |
-| 3 | Multi-hop | Feed the output of one API into the next (1–3 hops) | 346 | 869 | mean 2.05, max 3 |
+| 3 | Multi-hop | Feed the output of one API into the next (1–3 hops) | 339 | 869 | mean 2.05, max 3 |
 | 4 | Multi-source + policy | Multi-turn dialogue; mix APIs and document retrieval; obey a tool-use policy | 898 | 644 | mean 0.90, max 3 |
 
 Train and test cover different domains (for example 33 vs 54 domains in capability 1). Expect domains at test time that you never saw.
@@ -71,14 +71,13 @@ From `scripts/explore.py` on the train split.
 
 | Fact | Number | Why it matters |
 |---|---|---|
-| Capability 4 has many refusals | 132 of 892 dialogues (15%) have gold "I can not answer." | The policy gate decides these items outright. |
-| Refusals come only from "retrievers only" policies | All 64 items with a global "use document retrievers only" policy are refusals. Topic-conditional retriever-only policies split: 68 refuse, 72 API, 7 retriever. | The hard part is deciding whether the question falls under the policy's topic. |
+| Capability 4 has many refusals | 133 of 898 dialogues (15%) have gold "I can not answer." | The policy gate decides these items outright. |
+| Refusals come only from "retrievers only" policies | All 65 items with a global "use document retrievers only" policy are refusals. Topic-conditional retriever-only policies split: 68 refuse, 72 API, 7 retriever. | The hard part is deciding whether the question falls under the policy's topic. |
 | Most policy items are "no retrievers" | 43 global + 145 topic-conditional | These are allowed answers, but the agent must avoid retrievers. |
 | Paper results | Best model: 70.4% on single-hop endpoint tasks, 50–51% on compositional APIs, as low as 2.4% on unanswerable queries | Policy handling and multi-hop are where the points are. |
 | Where agents fail (paper) | Entity disambiguation and cross-source grounding, not tool-call syntax | Spend effort on argument values and entity matching. |
 | Capability 2 tools are one-off | 1,858 distinct gold tools for 1,860 questions | You can't memorise tools; you must retrieve them. |
-| Gold can be wrong | One capability-3 item asks about "Cairo Microsoft Innovation Lab" while the gold call uses "University of Tokyo" (`authors`, uuid `840942187214-79018c165928`) | Spot-check gold before you trust a score. We have not measured how common this is. |
-| Train has a gap | `world_development_indicators` has capability-4 inputs but no gold output in train (892 gold vs 898 inputs) | Scripts must handle missing gold. |
+| Gold can be wrong | One capability-3 item asks about "Cairo Microsoft Innovation Lab" while the gold call used "University of Tokyo" (`authors`, uuid `840942187214-79018c165928`). IBM corrected it on 8 Dec 2026 | Spot-check gold before you trust a score. We have not measured how common this is. |
 
 ## Setup: two paths
 
@@ -115,7 +114,7 @@ To plug in your own agent, subclass `AgentInterface` in [`agents/agent_interface
 | `scripts/download_train.py` | Pulls train task JSON for chosen capabilities (standard library only) |
 | `scripts/common.py` | Loaders, policy-type parser, gold answer source |
 | `scripts/explore.py` | Prints the facts table |
-| `scripts/policy_gate.py` | Offline refuse/answer proxy for capability 4, with a rule baseline (refusal F1 0.653) |
+| `scripts/policy_gate.py` | Offline refuse/answer proxy for capability 4, with a rule baseline (refusal F1 0.657) |
 
 `policy_gate.py` is our proxy, not the official metric. It tells you if your gate is right, not whether the full agent scores.
 
