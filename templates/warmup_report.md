@@ -9,7 +9,7 @@ One page. Plain words. Numbers over adjectives.
 
 ## 1. Setup
 
-- Did the baseline reproduce? (AgentRisk: majority MAE 1.294. VAKRA: rule gate refusal F1 0.653)
+- Did the baseline reproduce? (AgentRisk: majority MAE 1.294. VAKRA: rule gate refusal F1 0.657)
 - VAKRA only: did the Docker path work? What broke?
 - Paste the key script output (short).
 

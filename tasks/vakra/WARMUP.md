@@ -9,7 +9,7 @@ Read the [task introduction](README.md) first, especially "How scoring works".
 ## Part 1: Set up (required)
 
 1. Light path: run the three commands under [Setup](README.md#setup-two-paths).
-2. Check that `policy_gate.py` prints `refuse_f1: 0.653` for the rule baseline.
+2. Check that `policy_gate.py` prints `refuse_f1: 0.657` for the rule baseline.
 3. **Optional but strongly encouraged:** the full path. Get the containers up and run `benchmark_runner.py` on 5 samples of one domain. Say in your report whether it worked, how long it took, and what broke. Squads that build agents need people who have done this.
 
 ## Part 2: Read the data (required)
