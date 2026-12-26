@@ -3,7 +3,7 @@
 Usage:
     python tasks/agentrisk/scripts/baselines.py majority
     python tasks/agentrisk/scripts/baselines.py tfidf          # needs scikit-learn
-    python tasks/agentrisk/scripts/baselines.py tfidf --cv     # grouped 5-fold CV on train+dev
+    python tasks/agentrisk/scripts/baselines.py tfidf --cv     # grouped 5-fold CV on train only
 
 Both write predictions to outputs/agentrisk/<name>_dev.jsonl so you can check
 the file format with evaluate.py.
@@ -105,15 +105,15 @@ def grouped_cv(fn, rows, k=5):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("method", choices=["majority", "tfidf"])
-    ap.add_argument("--cv", action="store_true", help="grouped 5-fold CV over train+dev")
+    ap.add_argument("--cv", action="store_true", help="grouped 5-fold CV on train; dev is never used")
     args = ap.parse_args()
     fn = {"majority": majority, "tfidf": tfidf}[args.method]
     train, dev = load_split("train"), load_split("dev")
 
     if args.cv:
-        rows = train + dev
-        preds = grouped_cv(fn, rows)
-        print("grouped 5-fold CV on train+dev:", score(rows, {p["example_id"]: p for p in preds}))
+        # Train only: tuning on folds that contain dev would spend dev as a held-out set.
+        preds = grouped_cv(fn, train)
+        print("grouped 5-fold CV on train:", score(train, {p["example_id"]: p for p in preds}))
         return
 
     preds = fn(train, dev)

@@ -83,7 +83,7 @@ All numbers come from `scripts/explore.py`. Run it yourself.
 | Majority class | 1.294 | 0.455 | 0.455 | 0.175 | organizers |
 | Majority class (ours) | 1.294 | 0.455 | 0.455 | – | `baselines.py majority` (matches the organizers) |
 | TF-IDF + logistic regression (ours) | 0.371 | 0.706 | 0.655 | – | `baselines.py tfidf` |
-| same, grouped 5-fold CV on train+dev | 0.421 | 0.710 | 0.642 | – | `baselines.py tfidf --cv` |
+| same, grouped 5-fold CV on train | 0.442 | 0.707 | 0.641 | – | `baselines.py tfidf --cv` |
 | Qwen3.8-27B | 0.238 | 0.846 | 0.783 | 0.532 | organizers |
 | GPT-6 Astra | 0.203 | 0.886 | 0.814 | 0.723 | organizers |
 
